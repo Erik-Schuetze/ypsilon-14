@@ -2,8 +2,8 @@ name: Build and Release
 
 on:
   push:
-    branches:
-      - main
+    tags:
+      - 'v*'
 
 # Least privilege for the whole workflow. Only the release job needs write
 # access, and every action it runs is pinned to a full commit SHA because a
